@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        * {
+            margin:0;
+            box-sizing: border-box;
+            font-family: "Inter", sans-serif;
+        }
+        .grid {
+            height: 100vh;
+            display: grid;
+            text-align: center;
+            grid-template-columns: 3fr 1fr;
+            grid-template-rows: 1fr 1fr 0.5fr 0.5fr 1fr 1fr;
+            grid-template-areas:
+        'header header'
+       'content-1 spam-1'
+       'content-2 spam-1'
+       'content-2 spam-2'
+       'content-3 spam-2'
+       'footer footer'
+        }
+        .grid header {
+            grid-area: header;
+            background-color: #8D8484;
+            color: #000000;
+            padding-top: 60px;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+        }
+        .grid section:nth-child(2) {
+            grid-area: content-1;
+            background-color: #776969;
+            color: white;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+            padding-top: 60px;
+        }
+        .grid section:nth-child(3){
+            grid-area: content-2;
+            background-color:#643030;
+            color: white;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+            padding-top: 60px;
+        }
+        .grid section:nth-child(4) {
+            grid-area: content-3;
+            background-color: #441818;
+            color: white;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+            padding-top: 60px;
+        }
+        .grid aside:nth-child(5) {
+            grid-area: spam-1;
+            background-color: #937575;
+            color: white;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+            padding-top: 100px;
+        }
+        .grid aside:nth-child(6) {
+            grid-area: spam-2;
+            background-color:#644C4C;
+            color: white;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+            padding-top: 100px;
+        }
+        .grid footer {
+            grid-area: footer;
+            background-color: #BDBDBD;
+            color: #000000;
+            padding-top: 60px;
+            font-weight: 400;
+            font-size: 45px;
+            line-height: 100%;
+        }
+    </style>
+</head>
+<body>
+<div class="grid">
+    <header>
+        <h2>Header</h2>
+    </header>
+    <section>
+        <p>Content-1</p>
+    </section>
+    <section>
+        <p>Content-2</p>
+    </section>
+    <section>
+        <p>Content-3</p>
+    </section>
+    <aside>
+        <p>Spam-1</p>
+    </aside>
+    <aside>
+        <p>Spam-2</p>
+    </aside>
+    <footer>
+        <p>footer</p>
+    </footer>
+</div>
+</body>
+</html>
